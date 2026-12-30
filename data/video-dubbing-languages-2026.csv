@@ -1,0 +1,33 @@
+iso_code,language_en,native_name,script,direction,ideal_dub_cps,max_dub_cps,expansion_vs_en,youtube_mla_supported,dubbing_pacing_note
+en,English,English,Latin,LTR,15,20,1.00,true,Baseline pacing for technical tutorials and product demos
+es,Spanish,Español,Latin,LTR,17,22,1.20,true,Spanish clauses expand ~15-25%; compress filler phrasing before TTS
+fr,French,Français,Latin,LTR,16,21,1.18,true,Formal phrasing runs longer; prefer concise conversational French
+de,German,Deutsch,Latin,LTR,15,20,1.15,true,Compound nouns increase word length; check cue breaks carefully
+ja,Japanese,日本語,Kana/Kanji,LTR,6,9,0.75,true,Mora-timed delivery; shorten honorific tails to avoid rushed dubs
+zh,Chinese (Mandarin),中文（普通话）,Han,LTR,5,8,0.65,true,High information density per character; pad pauses to match video cuts
+ar,Arabic,العربية,Arabic,RTL,14,19,1.10,true,RTL subtitle rendering required; watch brand-name bidi ordering
+hi,Hindi,हिन्दी,Devanagari,LTR,14,19,1.12,true,Natural Hinglish technical terms often sound cleaner than literal translations
+ko,Korean,한국어,Hangul,LTR,8,12,0.85,true,Verb-final structure shifts emphasis; align beats across sentence clauses
+pt,Portuguese,Português,Latin,LTR,16,21,1.18,true,Choose Brazilian vs European Portuguese consistently across glossary terms
+it,Italian,Italiano,Latin,LTR,16,21,1.16,true,Expressive syllable cadence; avoid stacking stacked subordinate clauses
+ru,Russian,Русский,Cyrillic,LTR,15,20,1.14,true,Longer inflected words benefit from concise spoken phrasing
+tr,Turkish,Türkçe,Latin,LTR,15,20,1.08,true,Agglutinative suffixes extend words; review proper-noun inflection
+nl,Dutch,Nederlands,Latin,LTR,15,20,1.08,true,Close cadence to English; direct spoken tone works well
+pl,Polish,Polski,Latin,LTR,15,20,1.12,true,Consonant clusters need slightly lower CPS for crisp TTS articulation
+sv,Swedish,Svenska,Latin,LTR,15,20,1.04,true,Natural rhythmic match to English tutorials
+no,Norwegian,Norsk,Latin,LTR,15,20,1.04,true,Compact syntax fits standard English timing windows closely
+da,Danish,Dansk,Latin,LTR,15,20,1.05,true,Keep short sentence units for clearest speech synthesis
+fi,Finnish,Suomi,Latin,LTR,14,19,1.12,true,Long inflected words require careful line wrapping in SRT/VTT
+el,Greek,Ελληνικά,Greek,LTR,15,20,1.16,true,Moderately higher syllable count than English; trim redundant intros
+cs,Czech,Čeština,Latin,LTR,15,20,1.08,true,Verify technical loanwords in glossary lock before synthesis
+ro,Romanian,Română,Latin,LTR,16,21,1.15,true,Romance expansion similar to Italian/Spanish
+uk,Ukrainian,Українська,Cyrillic,LTR,15,20,1.12,true,Review technical acronyms for phonetic pronunciation
+vi,Vietnamese,Tiếng Việt,Latin,LTR,14,19,1.05,true,Tonal clarity degrades if cues exceed max CPS
+th,Thai,ไทย,Thai,LTR,12,17,1.00,true,No spaces between words; keep clear clause boundaries for natural pauses
+id,Indonesian,Bahasa Indonesia,Latin,LTR,15,20,1.12,true,Conversational tone avoids stiff formal prefixes
+ms,Malay,Bahasa Melayu,Latin,LTR,15,20,1.10,true,Keep product terminology consistent with regional creator usage
+fil,Filipino,Filipino,Latin,LTR,16,21,1.16,true,Code-switched product names are widely expected by viewers
+he,Hebrew,עברית,Hebrew,RTL,13,18,0.92,true,RTL direction; isolate Latin brand names cleanly in VTT cues
+bn,Bengali,বাংলা,Bengali,LTR,14,19,1.12,true,Keep conversational pacing under 19 CPS for clear articulation
+ur,Urdu,اردو,Arabic,RTL,13,18,1.10,true,RTL rendering; verify English technical terms stay intact
+sw,Swahili,Kiswahili,Latin,LTR,15,20,1.15,true,Syllable-regular rhythm benefits from concise spoken sentences

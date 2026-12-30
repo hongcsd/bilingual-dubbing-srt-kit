@@ -1,0 +1,33 @@
+{
+  "name": "bilingual-dubbing-srt-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency bilingual SRT/WebVTT parser, dubbing speaking-rate (CPS) validator, brand glossary lock checker, and lossless FFmpeg MP4 remux helper + CC BY 4.0 32-language dubbing pacing dataset.",
+  "type": "module",
+  "main": "./index.js",
+  "bin": {
+    "bilingual-srt-kit": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/kit.test.mjs"
+  },
+  "keywords": [
+    "srt",
+    "webvtt",
+    "subtitles",
+    "video-dubbing",
+    "video-translation",
+    "ffmpeg",
+    "localization",
+    "bilingual-subtitles",
+    "cps"
+  ],
+  "homepage": "https://translatevideoaudio.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hongcsd/bilingual-dubbing-srt-kit.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
