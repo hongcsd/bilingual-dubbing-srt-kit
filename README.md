@@ -1,5 +1,7 @@
 # bilingual-dubbing-srt-kit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25779197.svg)](https://doi.org/10.5281/zenodo.25779197)
+
 Zero-dependency JavaScript toolkit, CLI, and **CC BY 4.0 32-language dubbing pacing dataset** for creators and engineers localizing videos into multiple languages.
 
 Built and maintained alongside [TranslateVideoAudio](https://translatevideoaudio.com) — an audio-first AI video dubbing studio that preserves background music, clones original speaker timbre, and lets creators review bilingual transcripts before synthesis.
@@ -55,6 +57,11 @@ const glossary = checkGlossaryLock(cues, ['Fuji X100VI']);
 ## Open Dataset (`CC BY 4.0`)
 
 [`data/video-dubbing-languages-2026.csv`](./data/video-dubbing-languages-2026.csv) covers 32 video-dubbing target languages with ISO codes, native names, LTR/RTL direction, ideal & max spoken CPS, expansion ratios vs. English, and YouTube multi-language audio support.
+
+**Official archival & dataset mirrors:**
+- **Zenodo (CERN permanent DOI `10.5281/zenodo.25779197`)**: https://zenodo.org/records/25779197
+- **Hugging Face Datasets**: https://huggingface.co/datasets/hongcsd/video-dubbing-languages-2026
+- **Kaggle Datasets**: https://www.kaggle.com/datasets/pandawander/video-dubbing-32-languages-pacing-2026
 
 ## Related workflows
 
